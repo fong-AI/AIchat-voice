@@ -1,0 +1,48 @@
+# OpenAI Realtime Console Prompts
+
+This file contains example prompts and guidance for using the OpenAI Realtime Console.
+
+## Effective Prompts for GPT-4o Realtime
+
+1. **Conversational Queries**
+   - "Tell me about the latest developments in AI"
+   - "Explain quantum computing in simple terms"
+   - "What are the best practices for React development?"
+
+2. **Tool Usage Examples**
+   - "Can you help me debug this code snippet?"
+   - "Analyze this data and create a visualization"
+   - "Write a function that calculates Fibonacci numbers"
+
+3. **Real-time Collaboration**
+   - "Let's brainstorm ideas for a new web application"
+   - "Help me outline a technical blog post about WebRTC"
+   - "Can you review my project architecture as I describe it?"
+
+4. **Audio Interaction Tips**
+   - Speak clearly and at a moderate pace
+   - Pause briefly between different topics or questions
+   - For complex technical terms, consider spelling them out
+
+5. **Session Management**
+   - Start a new session for completely different topics
+   - Use the event log to track the conversation history
+   - Remember that audio and data channels work together in the session
+
+## Technical Notes
+
+- The realtime console uses WebRTC for audio communication
+- Data is exchanged via a data channel in JSON format
+- Each message contains a unique event_id and timestamp
+- The model used is gpt-4o-realtime-preview-2024-12-17
+
+## Example Conversation Flow
+
+1. Start session using the controls
+2. Send an initial prompt or question
+3. Observe the response in the event log
+4. Continue the conversation naturally
+5. Use the tool panel for specialized interactions
+6. End the session when complete
+
+Remember that the realtime API is designed for fluid, conversational interactions rather than single-turn queries.
